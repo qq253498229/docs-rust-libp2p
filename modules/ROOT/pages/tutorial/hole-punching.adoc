@@ -140,14 +140,14 @@ RUST_LOG=info ./dcutr-example --secret-key-seed 2 --mode dial --relay-address /i
 
 你应该看到以下日志出现：
 
-* 1. 拨号客户端通过中继服务器建立到监听客户端的中继连接。注意 link:{link6}[Multiaddr] 中的 link:{link5}[/p2p-circuit 协议]。
+* 1. 拨号客户端通过中继服务器建立到监听客户端的中继连接。注意 link:{link6}[Multiaddr,window=_blank] 中的 link:{link5}[/p2p-circuit 协议,window=_blank]。
 
 [source,shell]
 ----
 [2022-01-30T12:54:10Z INFO  client] Established connection to PeerId("12D3KooWPjceQrSwdWXPyLLeABRXmuqt69Rg3sBYbU1Nft9HyQ6X") via Dialer { address: "/ip4/$RELAY_PEER_ID/tcp/4001/p2p/12D3KooWDpJ7As7BWAwRMfu1VU2WCqNjvq387JEYKDBj4kx6nXTN/p2p-circuit/p2p/12D3KooWPjceQrSwdWXPyLLeABRXmuqt69Rg3sBYbU1Nft9HyQ6X", role_override: Dialer }
 ----
 
-* 2. 直接连接升级，也称为打洞，成功。由 link:{link3}[dcutr] 通过包含 link:{link8}[Result::Ok] 的 link:{link7}[事件] 报告，其中包含新直接连接的 link:{link9}[ConnectionId]。
+* 2. 直接连接升级，也称为打洞，成功。由 link:{link3}[dcutr,window=_blank] 通过包含 link:{link8}[Result::Ok,window=_blank] 的 link:{link7}[事件,window=_blank] 报告，其中包含新直接连接的 link:{link9}[ConnectionId,window=_blank]。
 
 [source,shell]
 ----

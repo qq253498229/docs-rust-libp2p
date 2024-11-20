@@ -1,1 +1,2 @@
 * xref:tutorial/hole-punching.adoc[打洞教程]
+* xref:tutorial/ping.adoc[Ping教程]
