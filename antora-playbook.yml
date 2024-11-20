@@ -1,5 +1,5 @@
 site:
-  title: docs-rust-libp2p
+  title: libp2p入门
   start_page: docs-rust-libp2p::index.adoc
 content:
   sources:

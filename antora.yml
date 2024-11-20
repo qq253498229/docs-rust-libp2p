@@ -1,5 +1,5 @@
 name: docs-rust-libp2p
-title: docs-rust-libp2p
+title: libp2p入门
 version: '0.0.1'
 start_page: ROOT:index.adoc
 nav:
@@ -11,3 +11,4 @@ asciidoc:
     sectnums: 6
     toc-title: 目录
     toclevels: 6
+    sectnumlevels: 0@
