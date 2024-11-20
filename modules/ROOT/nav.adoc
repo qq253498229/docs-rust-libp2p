@@ -1,2 +1,5 @@
-* xref:tutorial/hole-punching.adoc[打洞教程]
-* xref:tutorial/ping.adoc[Ping教程]
+* 教程
+** xref:tutorial/hole-punching.adoc[打洞教程]
+** xref:tutorial/ping.adoc[Ping教程]
+* 示例
+** xref:example/chat.adoc[聊天]

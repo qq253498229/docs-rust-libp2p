@@ -7,3 +7,8 @@ Rust-libp2p入门教程
 * xref:tutorial/hole-punching.adoc[打洞教程]
 * xref:tutorial/ping.adoc[Ping教程 - rust-libp2p入门]
 
+示例代码
+
+展示如何使用rust-libp2p的一些示例。
+
+* 一个基本的 xref:example/chat.adoc[聊天] 应用程序，演示了libp2p、mDNS和gossip协议。
