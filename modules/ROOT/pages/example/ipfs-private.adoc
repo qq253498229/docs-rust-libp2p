@@ -1,0 +1,48 @@
+= IPFS 私有实现
+
+== 描述
+
+这个示例展示了一个可以与IPFS交互的libp2p节点的最小实现。它使用gossipsub协议进行pubsub消息传递，使用ping协议进行网络连通性测试，以及使用identify协议进行节点识别。该节点可以用来与已启用gossipsub的其他IPFS节点通信。
+
+要与其他节点建立连接，你可以提供它们的multiaddresses作为命令行参数。启动时，示例会显示一个你可以从 `go-ipfs` 或 `js-ipfs` 节点拨打的地址列表。
+
+== 用法
+
+要运行这个示例，请按照以下步骤操作：
+
+* 1.使用Cargo构建并运行示例：
+
+[source,shell]
+----
+cargo run [ADDRESS_1] [ADDRESS_2] ...
+----
+
+将 `[ADDRESS_1]`、`[ADDRESS_2]` 等替换为你想要连接的节点的multiaddresses。你可以提供多个地址作为命令行参数。
+
+NOTE: multiaddress应该采用以下格式：`/ip4/127.0.0.1/tcp/4001/p2p/peer_id`。
+
+* 2.一旦示例运行，你可以使用以下命令与IPFS节点交互：
+** *Pubsub (Gossipsub)*：你可以使用gossipsub协议在“chat”主题上发送和接收消息。要发送消息，只需在控制台中输入并按Enter键。消息将使用gossipsub广播给其他已连接的节点。
+** *Ping*：你可以ping其他已连接的节点以测试网络连通性。示例会显示成功ping的往返时间（RTT）或指示是否发生超时。
+
+== 结论
+
+这个示例提供了一个使用libp2p的基本IPFS节点实现。它演示了如何使用gossipsub、ping和identify协议来实现与其他IPFS节点的通信。通过运行这个示例并探索其功能，你可以了解如何使用Rust构建更高级的P2P应用程序。
+
+请随意尝试不同的multiaddresses，并探索libp2p在IPFS背景下的能力。编程愉快！
+
+== 代码
+
+=== Cargo.toml
+
+[source,yaml]
+----
+include::partial$example/ipfs-private/Cargo.toml[]
+----
+
+=== main.rs
+
+[source,rust]
+----
+include::partial$example/ipfs-private/main.rs[]
+----
