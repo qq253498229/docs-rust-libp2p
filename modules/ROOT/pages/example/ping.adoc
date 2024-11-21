@@ -1,0 +1,49 @@
+= Ping示例
+
+== 描述
+
+这个 ping 示例展示了如何创建一个节点网络，这些节点建立连接，协商 ping 协议，并相互 ping。
+
+== 用法
+
+要运行这个示例，请按照以下步骤操作：
+
+* 1.在第一个终端窗口中，运行以下命令：
+
+[source,shell]
+----
+cargo run
+----
+
+这个命令启动一个节点，并打印 `PeerId` 和监听地址，例如 `Listening on /ip4/0.0.0.0/tcp/24915`。
+
+* 2.在第二个终端窗口中，用以下命令启动示例的新实例：
+
+[source,shell]
+----
+cargo run -- /ip4/127.0.0.1/tcp/24915
+----
+
+将 `/ip4/127.0.0.1/tcp/24915` 替换为从第一个终端窗口获得的第一个节点的监听地址。
+
+* 3.这两个节点将建立连接，协商 ping 协议，并开始相互 ping。
+
+== 结论
+
+ping 示例演示了如何使用 libp2p 创建一个简单的 p2p 网络并实现一个 ping 协议。通过运行多个节点并观察 ping 行为，用户可以了解 libp2p 如何促进对等体之间的通信和交互。
+
+== 代码
+
+=== Cargo.toml
+
+[source,yaml]
+----
+include::partial$example/ping/Cargo.toml[]
+----
+
+=== main.rs
+
+[source,rust]
+----
+include::partial$example/ping/main.rs[]
+----

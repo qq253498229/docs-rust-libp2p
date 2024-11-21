@@ -7,3 +7,4 @@
 ** xref:example/file-sharing.adoc[基本文件共享应用程序]
 ** xref:example/ipfs-kad.adoc[IPFS Kademlia]
 ** xref:example/ipfs-private.adoc[IPFS 私有实现]
+** xref:example/ping.adoc[Ping]
