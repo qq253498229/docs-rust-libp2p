@@ -1,0 +1,67 @@
+= autonat
+
+== 描述
+
+这个示例由客户端和服务器组成，展示了在libp2p中使用AutoNAT和识别协议的用法。
+
+== 使用说明
+
+=== 客户端
+
+示例的客户端部分展示了AutoNAT和识别协议的结合使用。识别协议允许本地对等方确定其外部地址，这些地址随后被包含在发送给服务器的AutoNAT回拨请求中。
+
+要运行客户端示例，请按照以下步骤操作：
+
+* 1.按照 `examples/server` 目录中提供的说明启动服务器。
+* 2.打开一个新的终端。
+* 3.在终端中运行以下命令：
+
+[source,shell]
+----
+cargo run --bin autonat_client -- --server-address <server-addr> --server-peer-id <server-peer-id> --listen-port <port>
+----
+
+注意：`--listen-port` 参数是可选的，允许你指定本地客户端应该监听的固定端口。
+
+== 服务器
+
+服务器端示例展示了一个基本的AutoNAT服务器，支持autonat和识别协议。
+
+要启动服务器，请按照以下步骤操作：
+
+* 1.打开一个终端。
+* 2.运行以下命令：
+
+[source,shell]
+----
+cargo run --bin autonat_server -- --listen-port <port>
+----
+
+注意：`--listen-port` 参数是可选的，允许你设置本地对等方应该监听的固定端口。
+
+== 结论
+
+通过结合AutoNAT和识别协议，示例展示了对等方之间建立直接连接和交换外部地址信息的过程。用户可以探索提供的客户端和服务器代码，以深入了解libp2p的实现细节和功能。
+
+== 代码
+
+=== Cargo.toml
+
+[source,yaml]
+----
+include::partial$example/autonat/Cargo.toml[]
+----
+
+=== autonat_client.rs
+
+[source,rust]
+----
+include::partial$example/autonat/autonat_client.rs[]
+----
+
+=== autonat_server.rs
+
+[source,rust]
+----
+include::partial$example/autonat/autonat_server.rs[]
+----

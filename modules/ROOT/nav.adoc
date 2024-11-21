@@ -9,3 +9,4 @@
 ** xref:example/ipfs-private.adoc[IPFS 私有实现]
 ** xref:example/ping.adoc[Ping]
 ** xref:example/rendezvous.adoc[Rendezvous]
+** xref:example/autonat.adoc[AutoNAT]

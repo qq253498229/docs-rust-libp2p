@@ -9,7 +9,7 @@ Rust-libp2p入门教程
 
 示例代码
 
-展示如何使用rust-libp2p的一些示例。
+展示如何使用rust-libp2p的一些 link:https://github.com/libp2p/rust-libp2p/tree/master/examples[示例]。
 
 * xref:example/chat.adoc[聊天应用程序示例]: 一个基本的聊天应用程序，演示了libp2p、mDNS和gossip协议。
 * xref:example/distributed-key-value-store.adoc[分布式键值存储]: 一个展示libp2p以及mDNS和Kademlia协议的基本键值存储。
@@ -19,3 +19,7 @@ Rust-libp2p入门教程
 * xref:example/ipfs-private.adoc[IPFS 私有实现]: 使用gossipsub、ping和identify协议来实现ipfs私有蜂群功能。
 * xref:example/ping.adoc[Ping]: 小型ping克隆程序，向对等方发送一个ping，期望得到一个pong作为响应。查看教程，了解逐步构建示例的指南。
 * xref:example/rendezvous.adoc[Rendezvous]: Rendezvous协议。参见规范。
+
+其它示例
+
+* xref:example/autonat.adoc[]
