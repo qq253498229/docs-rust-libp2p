@@ -1,0 +1,90 @@
+= Rendezvous
+
+== 描述
+
+这个会合协议示例展示了如何实现一个会合服务器以及如何使用不同的二进制文件与之交互。会合服务器促进了对等方的注册和发现，使得对等方能够以去中心化的方式找到彼此并进行通信。
+
+== 使用说明
+
+要运行这个示例，请按照以下步骤操作：
+
+* 1.启动会合服务器，运行以下命令：
+
+[source,shell]
+----
+RUST_LOG=info cargo run --bin rendezvous-example
+----
+
+这个命令启动了会合服务器，它将监听传入的连接并处理对等方的注册和发现。
+
+* 2.通过执行以下命令注册一个对等方：
+
+[source,shell]
+----
+RUST_LOG=info cargo run --bin rzv-register
+----
+
+这个命令将一个对等方注册到会合服务器，允许其他对等方发现它。
+
+* 3.尝试通过运行以下命令发现之前步骤中注册的对等方：
+
+[source,shell]
+----
+RUST_LOG=info cargo run --bin rzv-discover
+----
+
+这个命令尝试使用会合服务器发现注册的对等方。如果成功，它将打印出被发现对等方的详细信息。
+
+* 4.此外，你可以尝试使用识别协议发现对等方，执行以下命令：
+
+[source,shell]
+----
+RUST_LOG=info cargo run --bin rzv-identify
+----
+
+这个命令演示了使用识别协议进行对等方发现。如果成功，它将打印出对等方的身份信息。
+
+* 5.尝试不同的注册、发现以及协议组合，以探索会合协议和libp2p库的能力。
+
+== 结论
+
+会合协议示例提供了一个实际的演示，展示了如何使用libp2p实现对等方的注册和发现。通过运行会合服务器并利用提供的二进制文件，用户可以在去中心化网络中注册对等方并发现它们。
+
+请随意探索代码，并根据你的特定用例定制会合服务器和二进制文件的行为。
+
+== 代码
+
+=== Cargo.toml
+
+[source,yaml]
+----
+include::partial$example/rendezvous/Cargo.toml[]
+----
+
+=== main.rs
+
+[source,rust]
+----
+include::partial$example/rendezvous/main.rs[]
+----
+
+=== bin/rzv-discovery.rs
+
+[source,rust]
+----
+include::partial$example/rendezvous/rzv-discovery.rs[]
+----
+
+=== bin/rzv-identify.rs
+
+[source,rust]
+----
+include::partial$example/rendezvous/rzv-identify.rs[]
+----
+
+=== bin/rzv-register.rs
+
+[source,rust]
+----
+include::partial$example/rendezvous/rzv-register.rs[]
+----

@@ -8,3 +8,4 @@
 ** xref:example/ipfs-kad.adoc[IPFS Kademlia]
 ** xref:example/ipfs-private.adoc[IPFS 私有实现]
 ** xref:example/ping.adoc[Ping]
+** xref:example/rendezvous.adoc[Rendezvous]
