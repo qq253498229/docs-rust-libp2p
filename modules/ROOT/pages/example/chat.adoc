@@ -36,12 +36,12 @@ mDNS discovered a new peer: {peerId}
 
 [source,yaml]
 ----
-include::partial$example/Cargo.toml[]
+include::partial$example/chat/Cargo.toml[]
 ----
 
 === main.rs
 
 [source,rust]
 ----
-include::partial$example/main.rs[]
+include::partial$example/chat/main.rs[]
 ----

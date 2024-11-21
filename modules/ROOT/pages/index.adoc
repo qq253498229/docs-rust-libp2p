@@ -11,4 +11,6 @@ Rust-libp2p入门教程
 
 展示如何使用rust-libp2p的一些示例。
 
-* 一个基本的 xref:example/chat.adoc[聊天] 应用程序，演示了libp2p、mDNS和gossip协议。
+* xref:example/chat.adoc[聊天应用程序示例]: 一个基本的聊天应用程序，演示了libp2p、mDNS和gossip协议。
+* xref:example/distributed-key-value-store.adoc[分布式键值存储]: 一个展示libp2p以及mDNS和Kademlia协议的基本键值存储。
+
