@@ -1,0 +1,110 @@
+= 基本文件共享应用程序示例
+
+== 描述
+
+这个示例展示了如何使用 libp2p 在 IPFS 网络上与 Kademlia 协议进行交互。代码演示了如何：
+
+* 执行 Kademlia 查询以找到特定 peer ID 最接近的节点
+* 将 PK 记录插入到 Kademlia DHT 中
+
+通过运行这个示例，用户可以更好地理解 Kademlia 协议如何在 IPFS 网络上运行和执行操作。
+
+== 使用说明
+
+示例代码展示了如何使用 Rust P2P 库在 IPFS 网络上执行 Kademlia 查询。
+
+=== 获取最接近的节点
+
+通过指定一个 peer ID 作为参数，代码将搜索给定 peer ID 最接近的节点。
+
+==== 参数
+
+运行示例代码：
+
+[source,shell]
+----
+cargo run -- get-peers [PEER_ID]
+----
+
+将 `[PEER_ID]` 替换为你想要搜索的 base58 编码的 peer ID。如果没有提供 peer ID，将生成一个随机的 peer ID。
+
+==== 示例输出
+
+运行示例代码后，你将在控制台看到输出。输出将显示 Kademlia 查询的结果，包括指定 peer ID 最接近的节点。
+
+==== 成功查询输出
+
+如果 Kademlia 查询成功找到最接近的节点，输出将是：
+
+[source,shell]
+----
+Searching for the closest peers to [PEER_ID]
+Query finished with closest peers: [peer1, peer2, peer3]
+----
+
+==== 失败查询输出
+
+如果 Kademlia 查询超时或没有可达节点，输出将指示失败：
+
+[source,shell]
+----
+Searching for the closest peers to [PEER_ID]
+Query finished with no closest peers.
+----
+
+=== 将 PK 记录插入到 DHT 中
+
+通过指定 `put-pk-record` 作为子命令，代码将生成的公钥作为 PK 记录插入到 DHT 中。
+
+==== 参数
+
+运行示例代码：
+
+[source,shell]
+----
+cargo run -- put-pk-record
+----
+
+==== 示例输出
+
+运行示例代码后，你将在控制台看到输出。输出将显示 Kademlia 操作的结果。
+
+==== 成功操作输出
+
+如果 Kademlia 查询成功找到最接近的节点，输出将是：
+
+[source,shell]
+----
+Putting PK record into the DHT
+Successfully inserted the PK record
+----
+
+==== 失败查询输出
+
+如果 Kademlia 操作超时或没有可达节点，输出将指示失败：
+
+[source,shell]
+----
+Putting PK record into the DHT
+Failed to insert the PK record
+----
+
+== 结论
+
+总之，这个示例提供了一个实用的演示，展示了如何使用 Rust P2P 库在 IPFS 网络上与 Kademlia 协议进行交互。通过检查代码并运行示例，用户可以深入了解 Kademlia 的内部工作原理以及它如何执行各种基本操作，如获取最接近的节点或将记录插入到 DHT 中。这些知识在开发点对点应用程序或理解去中心化网络时非常有价值。
+
+== 代码
+
+=== Cargo.toml
+
+[source,yaml]
+----
+include::partial$example/ipfs-kad/Cargo.toml[]
+----
+
+=== main.rs
+
+[source,rust]
+----
+include::partial$example/ipfs-kad/main.rs[]
+----

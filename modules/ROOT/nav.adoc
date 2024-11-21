@@ -5,3 +5,4 @@
 ** xref:example/chat.adoc[聊天]
 ** xref:example/distributed-key-value-store.adoc[分布式键值存储]
 ** xref:example/file-sharing.adoc[基本文件共享应用程序]
+** xref:example/ipfs-kad.adoc[IPFS Kademlia]
