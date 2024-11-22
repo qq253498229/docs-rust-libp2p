@@ -10,3 +10,4 @@
 ** xref:example/ping.adoc[Ping]
 ** xref:example/rendezvous.adoc[Rendezvous]
 ** xref:example/autonat.adoc[AutoNAT]
+** xref:example/relay-server.adoc[中继服务器]

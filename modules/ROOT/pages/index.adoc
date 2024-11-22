@@ -23,3 +23,4 @@ Rust-libp2p入门教程
 其它示例
 
 * xref:example/autonat.adoc[]
+* xref:example/relay-server.adoc[中继服务器]
